@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — JJ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin-shell">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="admin-sidebar">
+    <a href="index.html" class="brand"><img src="logo.svg" alt="JJ logo" class="brand-logo"></a>
+    <nav class="admin-nav">
+      <a href="admin.html" class="active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+        Dashboard
+      </a>
+      <a href="inventory.html" class="active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg>
+        Inventory
+      </a>
+      <a href="products.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 5h14v14H5z"/><path d="M9 9h6"/><path d="M9 15h4"/></svg>
+        Products
+      </a>
+      <a href="https://web.facebook.com/messages/e2ee/t/7230082713756433" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Inquiries
+      </a>
+      <a href="#" onclick="showToast('Settings coming soon'); return false;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+        Settings
+      </a>
+    </nav>
+    <div class="admin-sidebar-foot"></div>
+      <a href="index.html">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l-6-6 6-6"/><path d="M3 12h18"/></svg>
+        Back to Website
+      </a>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main class="admin-main">
+    <div class="admin-topbar">
+      <div>
+        <h1>Dashboard</h1>
+        <p>A quick look at your catalogue and stock levels.</p>
+      </div>
+      <div class="admin-profile">
+        <img src="logo.svg" alt="Admin logo" class="monogram">
+        <div>
+          <div class="name">Admin</div>
+          <div class="role">Store Manager</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ HOME PAGE EDITOR ============ -->
+    <div class="panel" id="homepage-editor-panel" style="margin-bottom:24px;">
+      <div class="panel-head">
+        <div>
+          <h3>Home Page Content</h3>
+          <p>Update the visible text across the homepage from here.</p>
+        </div>
+      </div>
+      <form id="homepage-editor-form" class="form-grid">
+        <div class="form-group">
+          <label for="home-nav-home">Navigation - Home</label>
+          <input type="text" id="home-nav-home" name="navHome" placeholder="Home">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-nav-products">Navigation - Products</label>
+            <input type="text" id="home-nav-products" name="navProducts" placeholder="Products">
+          </div>
+          <div class="form-group">
+            <label for="home-nav-about">Navigation - About</label>
+            <input type="text" id="home-nav-about" name="navAbout" placeholder="About Us">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-nav-contact">Navigation - Contact</label>
+            <input type="text" id="home-nav-contact" name="navContact" placeholder="Contact">
+          </div>
+          <div class="form-group">
+            <label for="home-nav-cta">Navigation CTA</label>
+            <input type="text" id="home-nav-cta" name="navCtaText" placeholder="Browse Products">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="home-hero-badge">Hero Badge</label>
+          <input type="text" id="home-hero-badge" name="heroBadge" placeholder="Small-Batch Beauty · Est. 2025">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-hero-heading">Hero Heading</label>
+            <input type="text" id="home-hero-heading" name="heroHeading" placeholder="Enhance Your">
+          </div>
+          <div class="form-group">
+            <label for="home-hero-highlight">Hero Highlight</label>
+            <input type="text" id="home-hero-highlight" name="heroHighlight" placeholder="Natural Beauty">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="home-hero-lead">Hero Description</label>
+          <textarea id="home-hero-lead" name="heroLead" rows="3" placeholder="Short intro for the homepage hero"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-hero-primary-btn">Hero Primary Button</label>
+            <input type="text" id="home-hero-primary-btn" name="heroPrimaryBtn" placeholder="Browse Products">
+          </div>
+          <div class="form-group">
+            <label for="home-hero-secondary-btn">Hero Secondary Button</label>
+            <input type="text" id="home-hero-secondary-btn" name="heroSecondaryBtn" placeholder="Learn our story">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="home-featured-eyebrow">Featured Eyebrow</label>
+          <input type="text" id="home-featured-eyebrow" name="featuredEyebrow" placeholder="Our Edit">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-featured-title">Featured Title</label>
+            <input type="text" id="home-featured-title" name="featuredTitle" placeholder="Featured Products">
+          </div>
+          <div class="form-group">
+            <label for="home-featured-button">Featured Button</label>
+            <input type="text" id="home-featured-button" name="featuredButton" placeholder="View All Products">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="home-featured-description">Featured Description</label>
+          <textarea id="home-featured-description" name="featuredDescription" rows="2" placeholder="Featured section description"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="home-about-eyebrow">About Eyebrow</label>
+          <input type="text" id="home-about-eyebrow" name="aboutEyebrow" placeholder="Why JJ">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-about-title">About Title</label>
+            <input type="text" id="home-about-title" name="aboutTitle" placeholder="Why Choose Us">
+          </div>
+          <div class="form-group">
+            <label for="home-about-description">About Description</label>
+            <textarea id="home-about-description" name="aboutDescription" rows="2" placeholder="About section description"></textarea>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-about-card-1-title">About Card 1 Title</label>
+            <input type="text" id="home-about-card-1-title" name="aboutCard1Title" placeholder="Clean, Conscious Formulas">
+          </div>
+          <div class="form-group">
+            <label for="home-about-card-1-text">About Card 1 Text</label>
+            <textarea id="home-about-card-1-text" name="aboutCard1Text" rows="2"></textarea>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-about-card-2-title">About Card 2 Title</label>
+            <input type="text" id="home-about-card-2-title" name="aboutCard2Title" placeholder="Small-Batch Craftsmanship">
+          </div>
+          <div class="form-group">
+            <label for="home-about-card-2-text">About Card 2 Text</label>
+            <textarea id="home-about-card-2-text" name="aboutCard2Text" rows="2"></textarea>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-about-card-3-title">About Card 3 Title</label>
+            <input type="text" id="home-about-card-3-title" name="aboutCard3Title" placeholder="Real Answers, Real Fast">
+          </div>
+          <div class="form-group">
+            <label for="home-about-card-3-text">About Card 3 Text</label>
+            <textarea id="home-about-card-3-text" name="aboutCard3Text" rows="2"></textarea>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-about-card-4-title">About Card 4 Title</label>
+            <input type="text" id="home-about-card-4-title" name="aboutCard4Title" placeholder="Made For Every Routine">
+          </div>
+          <div class="form-group">
+            <label for="home-about-card-4-text">About Card 4 Text</label>
+            <textarea id="home-about-card-4-text" name="aboutCard4Text" rows="2"></textarea>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="home-contact-eyebrow">Contact Eyebrow</label>
+          <input type="text" id="home-contact-eyebrow" name="contactEyebrow" placeholder="Get In Touch">
+        </div>
+        <div class="form-group">
+          <label for="home-contact-title">Contact Title</label>
+          <input type="text" id="home-contact-title" name="contactTitle" placeholder="Have a question before you order?">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-contact-item-1-title">Contact Item 1 Title</label>
+            <input type="text" id="home-contact-item-1-title" name="contactItem1Title" placeholder="Message us on Messenger">
+          </div>
+          <div class="form-group">
+            <label for="home-contact-item-1-text">Contact Item 1 Text</label>
+            <input type="text" id="home-contact-item-1-text" name="contactItem1Text" placeholder="Fastest way to ask about a product, shade, or order">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-contact-item-2-title">Contact Item 2 Title</label>
+            <input type="text" id="home-contact-item-2-title" name="contactItem2Title" placeholder="muzaresjeewelanne@gmail.com">
+          </div>
+          <div class="form-group">
+            <label for="home-contact-item-2-text">Contact Item 2 Text</label>
+            <input type="text" id="home-contact-item-2-text" name="contactItem2Text" placeholder="For wholesale and partnership enquiries">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-contact-item-3-title">Contact Item 3 Title</label>
+            <input type="text" id="home-contact-item-3-title" name="contactItem3Title" placeholder="Mon – Sat, 10:00 AM – 10:00 PM">
+          </div>
+          <div class="form-group">
+            <label for="home-contact-item-3-text">Contact Item 3 Text</label>
+            <input type="text" id="home-contact-item-3-text" name="contactItem3Text" placeholder="Replies usually within a few hours">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-contact-card-title">Contact Card Title</label>
+            <input type="text" id="home-contact-card-title" name="contactCardTitle" placeholder="Chat with JJ">
+          </div>
+          <div class="form-group">
+            <label for="home-contact-card-button">Contact Card Button</label>
+            <input type="text" id="home-contact-card-button" name="contactButton" placeholder="Message Us on Messenger">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="home-contact-card-text">Contact Card Description</label>
+          <textarea id="home-contact-card-text" name="contactCardText" rows="2" placeholder="Description shown in the contact card"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="home-footer-intro">Footer Intro</label>
+          <textarea id="home-footer-intro" name="footerIntro" rows="2" placeholder="Footer description"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-footer-explore-heading">Footer Explore Heading</label>
+            <input type="text" id="home-footer-explore-heading" name="footerExploreHeading" placeholder="Explore">
+          </div>
+          <div class="form-group">
+            <label for="home-footer-categories-heading">Footer Categories Heading</label>
+            <input type="text" id="home-footer-categories-heading" name="footerCategoriesHeading" placeholder="Categories">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-footer-contact-heading">Footer Contact Heading</label>
+            <input type="text" id="home-footer-contact-heading" name="footerContactHeading" placeholder="Contact">
+          </div>
+          <div class="form-group">
+            <label for="home-footer-copyright">Footer Copyright</label>
+            <input type="text" id="home-footer-copyright" name="footerCopyright" placeholder="© 2026 JJ Beauty Studio. All rights reserved.">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-footer-tagline">Footer Tagline</label>
+            <input type="text" id="home-footer-tagline" name="footerTagline" placeholder="Crafted with care for clean beauty.">
+          </div>
+          <div class="form-group">
+            <label for="home-footer-explore-home">Footer Explore Home</label>
+            <input type="text" id="home-footer-explore-home" name="footerExploreHome" placeholder="Home">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-footer-explore-products">Footer Explore Products</label>
+            <input type="text" id="home-footer-explore-products" name="footerExploreProducts" placeholder="Products">
+          </div>
+          <div class="form-group">
+            <label for="home-footer-explore-about">Footer Explore About</label>
+            <input type="text" id="home-footer-explore-about" name="footerExploreAbout" placeholder="About Us">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-footer-explore-contact">Footer Explore Contact</label>
+            <input type="text" id="home-footer-explore-contact" name="footerExploreContact" placeholder="Contact">
+          </div>
+          <div class="form-group">
+            <label for="home-footer-categories-skincare">Footer Categories Skincare</label>
+            <input type="text" id="home-footer-categories-skincare" name="footerCategoriesSkincare" placeholder="Skincare">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-footer-categories-makeup">Footer Categories Makeup</label>
+            <input type="text" id="home-footer-categories-makeup" name="footerCategoriesMakeup" placeholder="Makeup">
+          </div>
+          <div class="form-group">
+            <label for="home-footer-categories-bags">Footer Categories Bags</label>
+            <input type="text" id="home-footer-categories-bags" name="footerCategoriesBags" placeholder="Bags">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="home-footer-contact-messenger">Footer Contact Messenger</label>
+            <input type="text" id="home-footer-contact-messenger" name="footerContactMessenger" placeholder="Messenger">
+          </div>
+          <div class="form-group">
+            <label for="home-footer-contact-email">Footer Contact Email</label>
+            <input type="text" id="home-footer-contact-email" name="footerContactEmail" placeholder="muzaresjeewelanne@gmail.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="home-footer-contact-admin">Footer Contact Admin</label>
+          <input type="text" id="home-footer-contact-admin" name="footerContactAdmin" placeholder="Admin Login">
+        </div>
+
+        <div class="modal-actions" style="justify-content:flex-start;">
+          <button type="submit" class="btn btn-primary">Save Home Page</button>
+          <div id="homepage-save-status" style="color:var(--rose-deep); font-size:.95rem; margin-left:12px;"></div>
+        </div>
+      </form>
+    </div>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
